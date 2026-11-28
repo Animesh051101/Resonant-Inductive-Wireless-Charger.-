@@ -1,5 +1,4 @@
 # Resonant Inductive Wireless Charger 
-# Resonant Inductive Wireless Charger (1 MHz)
 
 ## Overview
 Designed a resonant inductive wireless power transfer system to transfer electrical energy between transmitter and receiver coils without physical electrical connections.
